@@ -1,0 +1,22 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Natural and balanced lighting for Vibrant Visuals without overexposure or wet-looking blocks.",
+        "name": "Nature Vibrant",
+        "uuid": "94c8e21a-3f7b-4d9c-8a1e-5b2f6d9c4e1a",
+        "version":[0, 1, 0],
+        "min_engine_version": [1, 21, 120]
+    },
+    "modules": [
+        {
+            "description": "Nature Vibrant PBR Resources",
+            "type": "resources",
+            "uuid": "3b7d1e9f-6a4c-482b-9d5f-1e8a7c3b6d4f",
+            "version": [0, 1, 0]
+        }
+    ],
+    "capabilities": [
+        "pbr"
+    ]
+}
+

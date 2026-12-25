@@ -1,0 +1,10 @@
+{
+    "format_version": "1.21.120",
+    "minecraft:water_settings": {
+        "description": { "identifier": "nature_vibrant:water" },
+        "particle_concentrations": { "chlorophyll": 0.35, "suspended_sediment": 0.25, "cdom": 0.6 },
+        "waves": { "enabled": true, "depth": 0.85, "frequency": 0.8, "octaves": 20, "speed": 1.6 },
+        "caustics": { "enabled": true, "frame_length": 0.05, "power": 1.6, "scale": 0.7 },
+        "biome_water_color_contribution": 0.35
+    }
+}

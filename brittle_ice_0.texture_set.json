@@ -1,0 +1,7 @@
+{
+    "format_version": "1.16.100",
+    "minecraft:texture_set": {
+        "color": "brittle_ice_0",
+        "metalness_emissive_roughness": [20, 0, 18]
+    }
+}
